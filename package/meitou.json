@@ -1,0 +1,14 @@
+{
+  "id": "kls-shader-hair",
+  "name": "TimeLight Shader Hair [MeitouClient Only]",
+  "apiVersion": 4,
+  "entry": "KlsShaderHair.ShaderHairEntry",
+  "assemblies": [
+    "TimeLight.ShaderHair.dll"
+  ],
+  "version": "1.0.0",
+  "gameVersion": ">=0.54.0 <0.54.1",
+  "loadAfter": [
+    "pza.leaf"
+  ]
+}
